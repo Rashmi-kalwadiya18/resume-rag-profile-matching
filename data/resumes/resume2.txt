@@ -1,0 +1,9 @@
+Candidate2 Kumar
+EXPERIENCE
+9 years experience in software development using Python, SQL, Machine Learning.
+
+SKILLS
+Python, SQL, Machine Learning
+
+EDUCATION
+B.Tech Computer Science

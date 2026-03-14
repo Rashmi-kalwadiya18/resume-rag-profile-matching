@@ -1,0 +1,9 @@
+Candidate7 Kumar
+EXPERIENCE
+8 years experience in software development using AWS, Spring Boot, Machine Learning.
+
+SKILLS
+AWS, Spring Boot, Machine Learning
+
+EDUCATION
+B.Tech Computer Science

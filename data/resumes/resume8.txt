@@ -1,0 +1,9 @@
+Candidate8 Kumar
+EXPERIENCE
+9 years experience in software development using React, Spring Boot, Machine Learning.
+
+SKILLS
+React, Spring Boot, Machine Learning
+
+EDUCATION
+B.Tech Computer Science

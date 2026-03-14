@@ -1,0 +1,9 @@
+Candidate12 Kumar
+EXPERIENCE
+8 years experience in software development using AWS, Docker, Python.
+
+SKILLS
+AWS, Docker, Python
+
+EDUCATION
+B.Tech Computer Science

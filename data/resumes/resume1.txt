@@ -1,0 +1,9 @@
+Candidate1 Kumar
+EXPERIENCE
+4 years experience in software development using Docker, SQL, AWS.
+
+SKILLS
+Docker, SQL, AWS
+
+EDUCATION
+B.Tech Computer Science

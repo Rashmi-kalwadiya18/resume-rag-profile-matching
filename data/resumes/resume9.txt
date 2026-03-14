@@ -1,0 +1,9 @@
+Candidate9 Kumar
+EXPERIENCE
+5 years experience in software development using React, SQL, Spring Boot.
+
+SKILLS
+React, SQL, Spring Boot
+
+EDUCATION
+B.Tech Computer Science

@@ -1,0 +1,9 @@
+Candidate4 Kumar
+EXPERIENCE
+3 years experience in software development using SQL, AWS, Python.
+
+SKILLS
+SQL, AWS, Python
+
+EDUCATION
+B.Tech Computer Science

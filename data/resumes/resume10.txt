@@ -1,0 +1,9 @@
+Candidate10 Kumar
+EXPERIENCE
+1 years experience in software development using Machine Learning, Java, AWS.
+
+SKILLS
+Machine Learning, Java, AWS
+
+EDUCATION
+B.Tech Computer Science

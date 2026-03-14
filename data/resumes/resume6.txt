@@ -1,0 +1,9 @@
+Candidate6 Kumar
+EXPERIENCE
+4 years experience in software development using AWS, Machine Learning, Docker.
+
+SKILLS
+AWS, Machine Learning, Docker
+
+EDUCATION
+B.Tech Computer Science

@@ -1,0 +1,9 @@
+Candidate13 Kumar
+EXPERIENCE
+3 years experience in software development using Docker, AWS, React.
+
+SKILLS
+Docker, AWS, React
+
+EDUCATION
+B.Tech Computer Science
